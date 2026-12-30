@@ -10,11 +10,12 @@ This repository introduces KBY-AI ID document liveness detection, which helps ve
 
 ## Resources
 
-- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
-- **Docker Hub:** [kbyai/face-liveness-detection](https://hub.docker.com/r/kbyai/face-liveness-detection)
-- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
-- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
-- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
+- 🆔 **ID Document Liveness Detection (Linux):** [Try Here](https://web.kby-ai.com)   <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
+- 🤗 **Hugging Face:** [Visit Here](https://huggingface.co/kby-ai)  
+- 📚 **Products & Resources:** [Browse Here](https://github.com/kby-ai/Product)  
+- 🛟 **Help Center:** [Read Here](https://docs.kby-ai.com)  
+- 💼 **KYC Verification Demo (Android):** [Check It Out](https://github.com/kby-ai/KYC-Verification-Demo-Android)  
+- 🙋‍♀️ **Docker Hub:** [Explore Here](https://hub.docker.com/r/kbyai/idl)  
 
 ## Try the API
 
@@ -24,12 +25,11 @@ Test the SDK in the [KBY-AI online demo](https://web.kby-ai.com).
 
   ![ID document liveness detection example](https://github.com/user-attachments/assets/33a18565-4173-4f25-8216-2365fe82be6e)
 
-## Contact
+## 📞 Contact Us
 
 For licensing, integration support, or custom development, contact the KBY-AI team:
 
-- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
-- **Telegram:** [@kbyai](https://t.me/kbyai)
-- **WhatsApp:** [+19092802609](https://wa.me/+19092802609)
-- **Discord:** [KBY-AI](https://discord.gg/CgHtWQ3k9T)
-- **Teams:** [KBY-AI](https://teams.live.com/l/invite/FBAYGB1-IlXkuQM3AY)
+🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)</br>
+🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)</br>
+🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
+🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
